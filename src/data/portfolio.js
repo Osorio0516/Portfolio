@@ -1,153 +1,141 @@
 /**
- * Portfolio Configuration
- * -----------------------
- * Edit the values below to personalize your portfolio.
- * To use your own Miku / Teto model photos, drop them into `public/images/`
- * and update `hero.media.defaultSrc` (Miku) and `hero.media.revealSrc` (Teto).
+ * Personal Portfolio Configuration
+ * --------------------------------
+ * Everything marked "TODO" is a placeholder: swap in your own details.
+ * 3D models live in `public/models/` (change the paths in hero.media if needed).
  */
 
 export const portfolioData = {
   brand: {
-    name: 'Lumora', // Replace with your name or studio name
-    tagline: 'Bold ideas, shipped with quiet precision.',
-    copyright: '© 2026 Lumora Studio. All rights reserved.',
+    name: 'Carlos Miguel Osorio', // TODO: your name
+    tagline: 'Developer & designer building thoughtful digital things.', // TODO
   },
 
   nav: [
     { label: 'Home', target: 'home' },
     { label: 'Work', target: 'works' },
-    { label: 'Services', target: 'services', hasCaret: true },
-    { label: 'Studio', target: 'about' },
-    { label: 'Careers', target: 'careers' },
+    { label: 'Skills', target: 'services' },
+    { label: 'About', target: 'about' },
+    { label: 'Stats', target: 'stats' },
     { label: 'Contact', target: 'contact', isModal: true },
   ],
 
   hero: {
-    eyebrow: 'Independent Portfolio',
-    watermark: 'LUMORA',
-    headlineLines: ['Bold ideas,', 'shipped with', 'quiet precision'],
-    ratingText: '200+ projects shipped',
+    eyebrow: 'Personal Portfolio',
+    watermark: 'CARLOS MIGUEL OSORIO', // TODO: big background text (keep it short)
+    headlineLines: ["Hi, I'm Carlos Miguel Osorio,", 'I design & build', 'for the web'], // TODO
+    ratingText: 'Open to freelance & full-time roles', // TODO
     primaryCta: "Let's Talk",
-    secondaryCta: 'View Work',
+    secondaryCta: 'View My Work',
     media: {
-      // Default visible 3D model (Miku)
       defaultModel: '/models/hatsune_miku_plushie.glb',
       defaultLabel: 'Hatsune Miku',
-      // Hovered 3D model (Teto) -> switches when user hovers Miku
       hoverModel: '/models/kasane_teto_fatass_plush.glb',
       hoverLabel: 'Kasane Teto',
     },
     carousel: [
-      { caption: 'Conversion design', title: 'Crafted to convert.' },
-      { caption: 'Engineering', title: 'Built to scale.' },
-      { caption: 'Brand systems', title: 'Designed to last.' },
+      { caption: 'Front-end', title: 'Crafted to delight.' },
+      { caption: 'Back-end', title: 'Built to scale.' },
+      { caption: 'Design', title: 'Made with care.' },
     ],
-    partnersTitle: 'Trusted by',
-    partners: [
-      'Kaido',
-      'Northpeak',
-      'Vellum',
-      'Orbit',
-      'Brightline',
-      'Cobalt',
-      'Mesa',
-    ],
-    footerLeft: 'Working since 2014',
-    footerCenter: 'Remote-first, worldwide',
+    partnersTitle: 'Tools I use', // TODO: or "Worked with" for companies
+    partners: ['React', 'JavaScript', 'Node.js', 'Python', 'Figma', 'Git', 'SQL'], // TODO
+    footerLeft: 'Coding since 20XX', // TODO
+    footerCenter: 'Based in Philippines · Open to remote', // TODO
     footerRight: 'Scroll to explore',
   },
 
   about: {
-    eyebrow: 'The Studio',
-    globeCaption: 'A distributed team building across every time zone.',
-    statementLead: 'We partner with ambitious teams to ship ',
+    eyebrow: 'About Me',
+    globeCaption: 'Based in the Philippines, working with people worldwide.', // TODO
+    statementLead: "I'm a developer who loves turning ideas into ",
     statementMuted:
-      'digital products, brand systems, and the strategy that holds them together.',
-    socialLabel: 'Find us online',
+      'clean, fast, and memorable digital experiences. Replace this with a short bio about your background, interests, and what drives you.', // TODO
+    socialLabel: 'Find me online',
     socials: [
-      { label: 'X / Twitter', href: '#contact', kind: 'x', primary: true },
-      { label: 'Behance', href: '#works', kind: 'dot', primary: false },
-      { label: 'Dribbble', href: '#works', kind: 'dot', primary: false },
+      { label: 'GitHub', href: '#contact', kind: 'x', primary: true }, // TODO: real URL
+      { label: 'LinkedIn', href: '#contact', kind: 'dot', primary: false },
+      { label: 'Instagram', href: '#contact', kind: 'dot', primary: false },
     ],
-    ctaLabel: 'About Us',
+    ctaLabel: 'More About Me',
   },
 
   createBand: [
-    { text: 'We', variant: 'light' },
+    { text: 'I', variant: 'light' },
     { text: 'Build', variant: 'accent' },
     { arrow: true, variant: 'dark' },
-    { text: 'Better', variant: 'ghost' },
+    { text: 'Things', variant: 'ghost' },
   ],
 
   portfolio: {
     eyebrow: 'Portfolio',
-    heading: 'Selected Work',
+    heading: 'Selected Projects',
     items: [
       {
-        title: 'Aster Labs',
-        category: 'Branding',
+        title: 'Project One', // TODO
+        category: 'Web App',
         year: '2025',
         description:
-          'A complete identity and go-to-market system for a fast-moving research startup.',
-        tags: ['Branding', 'Strategy', 'Design'],
+          'A short description of what this project does, the problem it solves, and your role in it.',
+        tags: ['React', 'Node.js', 'UI Design'],
         href: '#works',
       },
       {
-        title: 'Nova Finance',
-        category: 'Product',
+        title: 'Project Two',
+        category: 'Mobile',
+        year: '2025',
+        description:
+          'Describe the goal, the tech you used, and the result (users, performance, awards, etc.).',
+        tags: ['React Native', 'API', 'UX'],
+        href: '#works',
+      },
+      {
+        title: 'Project Three',
+        category: 'Branding',
         year: '2024',
         description:
-          'A finance platform reimagined — clear data, calm interfaces, and effortless flows.',
-        tags: ['Product Design', 'Web App', 'QA'],
+          'A design or branding piece: what the brief was and how you approached it.',
+        tags: ['Branding', 'Figma'],
         href: '#works',
       },
       {
-        title: 'Helio Studio',
-        category: 'Identity',
-        year: '2023',
+        title: 'Project Four',
+        category: 'Open Source',
+        year: '2024',
         description:
-          'A bold visual identity and art direction system built to scale across every surface.',
-        tags: ['Brand Identity', 'Art Direction'],
-        href: '#works',
-      },
-      {
-        title: 'Pulse Health',
-        category: 'Mobile',
-        year: '2023',
-        description:
-          'A wellness app grounded in research, shipped end to end from concept to release.',
-        tags: ['Mobile App', 'UX Research', 'Development'],
+          'A side project, tool, or contribution you are proud of and why it matters.',
+        tags: ['TypeScript', 'CLI', 'Open Source'],
         href: '#works',
       },
     ],
   },
 
   services: {
-    eyebrow: 'Services',
-    heading: 'What we do best',
+    eyebrow: 'Skills',
+    heading: 'What I do best',
     items: [
       {
         index: '01',
-        title: 'Software Development',
-        description: 'Scalable web & mobile products built to last.',
+        title: 'Web Development',
+        description: 'Fast, accessible sites and apps built with modern tools.',
         href: '#contact',
       },
       {
         index: '02',
-        title: 'Product Design',
+        title: 'UI / UX Design',
         description: 'Interfaces that feel effortless and look sharp.',
         href: '#contact',
       },
       {
         index: '03',
-        title: 'Quality Assurance',
-        description: 'Rigorous testing for flawless, confident releases.',
+        title: 'Back-end & APIs',
+        description: 'Reliable services, databases, and integrations.',
         href: '#contact',
       },
       {
         index: '04',
-        title: 'Consulting',
-        description: 'Strategy and direction for ambitious teams.',
+        title: 'Problem Solving',
+        description: 'Breaking down messy problems into clear, shippable steps.',
         href: '#contact',
       },
     ],
@@ -155,46 +143,45 @@ export const portfolioData = {
 
   stats: {
     eyebrow: 'By the numbers',
-    heading: 'Proof in the work, not the words.',
+    heading: 'A snapshot of my journey so far.',
     items: [
-      { value: 150, suffix: '+', label: 'Projects delivered' },
-      { value: 98, suffix: '%', label: 'Client retention' },
-      { value: 12, suffix: '', label: 'Years of craft' },
-      { value: 40, suffix: '+', label: 'Team members' },
+      { value: 20, suffix: '+', label: 'Projects built' }, // TODO
+      { value: 5, suffix: '+', label: 'Years of experience' },
+      { value: 10, suffix: '+', label: 'Happy clients' },
+      { value: 15, suffix: '+', label: 'Technologies used' },
     ],
   },
 
   footer: {
-    ctaLines: ['Have a project in mind?', "Let's get to work."],
-    ctaButton: 'Start a project',
-    tagline:
-      'An independent studio crafting brands, products, and the systems that connect them.',
+    ctaLines: ['Have a project in mind?', "Let's work together."],
+    ctaButton: 'Get in touch',
+    tagline: 'Developer & designer crafting clean, thoughtful digital experiences.', // TODO
     columns: [
       {
-        title: 'Company',
+        title: 'Navigate',
         links: [
+          { label: 'Home', href: '#home' },
+          { label: 'Work', href: '#works' },
           { label: 'About', href: '#about' },
-          { label: 'Careers', href: '#careers' },
-          { label: 'Partners', href: '#home' },
           { label: 'Contact', href: '#contact', isModal: true },
         ],
       },
       {
-        title: 'Services',
+        title: 'Skills',
         links: [
           { label: 'Development', href: '#services' },
           { label: 'Design', href: '#services' },
-          { label: 'Quality Assurance', href: '#services' },
-          { label: 'Consulting', href: '#services' },
+          { label: 'Back-end', href: '#services' },
+          { label: 'Problem Solving', href: '#services' },
         ],
       },
       {
         title: 'Social',
         links: [
-          { label: 'X / Twitter', href: '#contact' },
-          { label: 'Behance', href: '#works' },
-          { label: 'Dribbble', href: '#works' },
+          { label: 'GitHub', href: '#contact' },
           { label: 'LinkedIn', href: '#contact' },
+          { label: 'Instagram', href: '#contact' },
+          { label: 'Email', href: '#contact', isModal: true },
         ],
       },
     ],

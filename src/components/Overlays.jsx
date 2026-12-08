@@ -129,7 +129,7 @@ export function NavMenu({
             window.setTimeout(() => onOpenModal(), 160)
           }}
         >
-          Start a project →
+          Get in touch →
         </button>
       </div>
     </div>
@@ -231,10 +231,10 @@ export function RequestModal({ open, onClose, stopScroll, startScroll }) {
             <div className="modal-header">
               <div className="modal-eyebrow">
                 <span className="modal-eyebrow__dot" aria-hidden="true" />
-                <span>Start a project</span>
+                <span>Get in touch</span>
               </div>
               <h2 id="request-modal-title" className="modal-title">
-                Tell us what you&apos;re building.
+                Tell me what you&apos;re building.
               </h2>
             </div>
 
@@ -244,7 +244,7 @@ export function RequestModal({ open, onClose, stopScroll, startScroll }) {
                 <input
                   type="text"
                   required
-                  placeholder="Your name"
+                  placeholder="Carlos Miguel Osorio"
                   className="modal-field__input"
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -264,11 +264,11 @@ export function RequestModal({ open, onClose, stopScroll, startScroll }) {
               </label>
 
               <label className="modal-field">
-                <span className="modal-field__label">Project</span>
+                <span className="modal-field__label">Message</span>
                 <textarea
                   rows={4}
                   required
-                  placeholder="A few words about your project, timeline, and budget."
+                  placeholder="A few words about your project, idea, or opportunity."
                   className="modal-field__input modal-field__textarea"
                   value={form.project}
                   onChange={(e) =>
@@ -279,7 +279,7 @@ export function RequestModal({ open, onClose, stopScroll, startScroll }) {
 
               <div className="modal-footer">
                 <span className="modal-note">
-                  We reply within one business day.
+                  I reply within a couple of days.
                 </span>
                 <PillButton
                   type="submit"
@@ -288,7 +288,7 @@ export function RequestModal({ open, onClose, stopScroll, startScroll }) {
                   arrow="up-right"
                   disabled={submitting}
                 >
-                  {submitting ? 'Sending…' : 'Send request'}
+                  {submitting ? 'Sending…' : 'Send message'}
                 </PillButton>
               </div>
             </form>
@@ -299,11 +299,11 @@ export function RequestModal({ open, onClose, stopScroll, startScroll }) {
               <LogoMark />
             </div>
             <h2 id="request-modal-title" className="modal-success__title">
-              Request received
+              Message received
             </h2>
             <p className="modal-success__desc">
-              Thanks for reaching out — we&apos;ll get back to you within one
-              business day.
+              Thanks for reaching out — I&apos;ll get back to you within a
+              couple of days.
             </p>
             <PillButton variant="dark" onClick={onClose}>
               Close

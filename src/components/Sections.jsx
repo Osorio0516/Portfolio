@@ -547,7 +547,7 @@ function CreateTile({ item, index }) {
 
 export function CreateBand({ items }) {
   return (
-    <section className="create-band" aria-label="Studio ethos">
+    <section className="create-band" aria-label="Introduction band">
       <ul className="shell create-band__list">
         {items.map((item, idx) => (
           <CreateTile key={idx} item={item} index={idx} />
@@ -806,7 +806,7 @@ function StatCounter({ value, suffix, label, index }) {
 
 export function Stats({ data }) {
   return (
-    <section id="careers" className="stats-section">
+    <section id="stats" className="stats-section">
       <div className="shell stats__inner">
         <RevealBlock y={40} scale={0.99} duration={820} className="stats__panel">
           <Eyebrow tone="light">{data.eyebrow}</Eyebrow>
