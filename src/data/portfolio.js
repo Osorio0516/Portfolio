@@ -40,7 +40,7 @@ export const portfolioData = {
     ],
     partnersTitle: 'Tools I use', // TODO: or "Worked with" for companies
     partners: ['React', 'JavaScript', 'Node.js', 'Python', 'Figma', 'Git', 'SQL'], // TODO
-    footerLeft: 'Coding since 20XX', // TODO
+    footerLeft: 'Coding since 2023', // TODO
     footerCenter: 'Based in Philippines · Open to remote', // TODO
     footerRight: 'Scroll to explore',
   },
